@@ -7,8 +7,8 @@ This portfolio is designed as a **single-page web application** that reflects my
 ---
 
 ## 🌐 Live Preview
-🔗 [Visit Portfolio Website](https://your-portfolio-link.netlify.app)  
-*(Replace with your actual live link)*
+🔗 https://saishashank112.github.io/portfolio-application/  
+
 
 ---
 
@@ -40,8 +40,7 @@ This portfolio is designed as a **single-page web application** that reflects my
 |--------------|--------------------------------|
 | Frontend     | HTML5, CSS3, JavaScript        |
 | Styling      | Flexbox, Media Queries, Custom Animations |
-| Backend (optional) | Python Django / Node.js (future expansion) |
-| Hosting      | GitHub Pages / Netlify         |
+| Hosting      | GitHub Pages        |
 
 ---
 
@@ -51,7 +50,6 @@ This portfolio is designed as a **single-page web application** that reflects my
 portfolio/
 ├── index.html
 ├── style.css
-├── script.js
 ├── assets/
 │   └── images, logos
 ├── README.md
